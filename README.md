@@ -33,7 +33,7 @@ Aspiring cybersecurity professional passionate about systems, networks, and digi
 - **Core Concepts:** IPC (Inter-Process Communication), Shared Memory, Semaphores, Signals.
 - **Logic:** Simulated the flow of customers and clerks in a post office environment, handling concurrency and resource contention effectively.
 
-#### 🅿️ [Database Project – Blinkin' Park](https://github.com/Gabriferra15)
+#### 🅿️ [Database Project – Blinkin' Park]([https://github.com/Gabriferra15](https://github.com/Gabriferra15/Blinkin_Park_DB))
 *A relational database system for managing Turin parking facilities (garages, street zones, passes, inspections, and sanctions).*
 - **Tech:** SQL (DDL/DML), E-R Modeling, Logical Schema Restructuring.
 - **Features:** Tracks real-time spot availability, annual passes with non-concurrency rules, staff shifts, anomalies, and promotions.
