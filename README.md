@@ -21,7 +21,7 @@ Aspiring cybersecurity professional passionate about systems, networks, and digi
 | :--- | :--- | :--- |
 | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) **C** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) **Linux / Bash** | 🔐 **Cybersecurity Basics** |
 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) **Java** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) **Docker** | ☁️ **Cloud Computing** |
-| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) **SQL (PostgreSQL)** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) **Git & GitHub** | 🌐 **Networking (TCP/IP)** |
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white) **SQL (Relational)** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) **Git & GitHub** | 🌐 **Networking (TCP/IP)** |
 | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) **HTML/CSS/JS** | ⚙️ **Systems Programming** | 🗄️ **Relational DB Design** |
 
 ---
@@ -30,17 +30,17 @@ Aspiring cybersecurity professional passionate about systems, networks, and digi
 
 #### 📬 [Operating Systems Project – Post Office Simulation](https://github.com/Gabriferra15/Post_office_simulation)
 *A multi-process simulation developed in C.*
-* **Core Concepts:** IPC (Inter-Process Communication), Shared Memory, Semaphores, Signals.
-* **Logic:** Simulated the flow of customers and clerks in a post office environment, handling concurrency and resource contention effectively.
+- **Core Concepts:** IPC (Inter-Process Communication), Shared Memory, Semaphores, Signals.
+- **Logic:** Simulated the flow of customers and clerks in a post office environment, handling concurrency and resource contention effectively.
 
-#### 🌲 [Database Project – Protected Areas](https://github.com/Gabriferra15/Protected_Areas_Database_Project)
-*A comprehensive information system for Italian Natural Protected Areas.*
-* **Tech:** PostgreSQL, SQL, ER Modeling.
-* **Features:** Designed to manage tourism, CETS sustainability tracking, and guided tours.
-* **Highlights:** Implemented complex integrity constraints, triggers for automation, and performance optimization via strategic redundancy analysis.
+#### 🅿️ [Database Project – Blinkin' Park](https://github.com/Gabriferra15)
+*A relational database system for managing Turin parking facilities (garages, street zones, passes, inspections, and sanctions).*
+- **Tech:** SQL (DDL/DML), E-R Modeling, Logical Schema Restructuring.
+- **Features:** Tracks real-time spot availability, annual passes with non-concurrency rules, staff shifts, anomalies, and promotions.
+- **Highlights:** Analyzed redundancy trade-offs for `DisponibilitaPosti` and validated referential integrity constraints with test cases.
 
 #### 🌐 **Small Web Apps** *(In Progress)*
-* Developing lightweight applications using **Java Spring**, **HTML/CSS**, and **TypeScript** to strengthen full-stack understanding.
+- Developing lightweight applications using **Java Spring**, **HTML/CSS**, and **TypeScript** to strengthen full-stack understanding.
 
 ---
 
